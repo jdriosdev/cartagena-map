@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import destinations from "../../public/destinos_turisticos_2.json";
+import Image from "next/image";
 
 export function generateStaticParams() {
   return destinations.map(({ id }) => ({ id: String(id) }));
@@ -75,10 +76,12 @@ async function DestinationDetails({
             role="img"
             aria-label={`Photo placeholder for ${destination.name}`}
           >
-            <span className="photo-placeholder-icon" aria-hidden="true">
-              +
-            </span>
-            <span>Photo coming soon</span>
+            <Image
+              src={ `/photos/img (${destination.id }).webp`} 
+              width={500}
+              height={500}
+              alt="Picture of the author"
+            />
           </div>
 
           <div className="destination-description">
