@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Castillo San Felipe",
+    "category": "History",
+    "description": "A mighty hilltop fortress and Cartagena's greatest symbol of resilience.",
+    "coordinates": [10.4225, -75.5376],
+    "color": "#ef8d43",
+    "time": "45 min"
+  },
+  {
+    "id": 2,
+    "name": "Getsemaní",
+    "category": "Neighborhood",
+    "description": "Vibrant streets, colorful murals, plazas, and the best local nightlife.",
+    "coordinates": [10.4217, -75.5461],
+    "color": "#e6a34b",
+    "time": "1–2 hrs"
+  },
+  {
+    "id": 3,
+    "name": "Torre del Reloj",
+    "category": "Landmark",
+    "description": "The iconic stone gateway leading into Cartagena's Walled City.",
+    "coordinates": [10.4231, -75.5505],
+    "color": "#dd7862",
+    "time": "20 min"
+  },
+  {
+    "id": 4,
+    "name": "Plaza Santo Domingo",
+    "category": "Plaza",
+    "description": "A lively public square framed by cafés and Gertrudis's famous sculpture.",
+    "coordinates": [10.4251, -75.5494],
+    "color": "#75a6a1",
+    "time": "30 min"
+  },
+  {
+    "id": 5,
+    "name": "Las Bóvedas",
+    "category": "Culture",
+    "description": "Historic dungeons turned artisan galleries overlooking the sea.",
+    "coordinates": [10.4199, -75.5517],
+    "color": "#d7b45b",
+    "time": "40 min"
+  },
+  {
+    "id": 6,
+    "name": "Catedral de Cartagena",
+    "category": "Architecture",
+    "description": "A serene colonial cathedral at the heart of Plaza de la Aduana.",
+    "coordinates": [10.4253, -75.5477],
+    "color": "#80a7bd",
+    "time": "25 min"
+  }
+]

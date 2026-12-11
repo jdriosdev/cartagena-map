@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "name": "Plaza de Bolívar",
+    "category": "Plaza",
+    "sector_zone": "Centro Histórico",
+    "description": "La Plaza de Bolívar, o Parque de Bolívar, es un emblemático punto de encuentro ubicado dentro de la ciudad amurallada de Cartagena. Conocida anteriormente como plaza de la Iglesia, Plaza Mayor y Plaza de la Inquisición (desde 1610), adoptó su nombre actual en 1896 con la inauguración de la estatua de bronce de Simón Bolívar. Rodeada de edificaciones arquitectónicas y culturales como el Palacio de la Inquisición, la Catedral, el Palacio de la Proclamación, el Banco de la República y el Museo del Oro Zenú, ofrece un ambiente refrescante bajo sus altos árboles, donde se encuentra bancas para el descanso, partidas de ajedrez, artistas callejeros y vendedores de café, frutas y recuerdos. Durante la visita se observó una alta presencia de actividades turísticas, con varios grupos de tours guiados, principalmente de personas de la tercera edad, con recorridos para extranjeros en inglés y portugués principalmente. Plaza mayormente concurrida por turistas los fines de semana; entre semana se observa una menor afluencia de personas.",
+    "latitude": 10.423264241432,
+    "longitude": -75.5511573477503,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 44,
+    "name": "Ciénaga de la Virgen",
+    "category": "Naturaleza",
+    "sector_zone": "Norte de la ciudad",
+    "description": "La Ciénaga de la Virgen es una gran laguna costera al norte de Cartagena, separada del mar Caribe por una franja de tierra y conectada con él por canales y bocas. Está rodeada de manglares y es un hábitat de aves, peces, crustáceos y otras especies, además de una fuente de sustento para las comunidades pesqueras de la zona, como La Boquilla. Con el crecimiento de la ciudad, la ciénaga ha enfrentado problemas de contaminación, vertimientos y ocupación de sus orillas, por lo que su recuperación es un tema importante para la ciudad. Hoy se puede conocer mediante paseos en canoa o en lancha por los manglares, que permiten observar la naturaleza y conocer la vida local.",
+    "latitude": 10.4453195757316,
+    "longitude": -75.4942284722466,
+    "photo_by": "Nota. Adaptado de ¿Por qué la Ciénaga de la Virgen es uno de los ecosistemas más importantes de Cartagena?, de serena del mar, 2026, https://serenadelmar.com.co/por-que-la-cienaga-de-la-virgen-es-uno-de-los-ecosistemas-mas-importantes-de-cartagena/"
+  },
+  {
+    "id": 13,
+    "name": "Baluarte de Santo Domingo",
+    "category": "Fortificación",
+    "sector_zone": "Centro Histórico",
+    "description": "El Baluarte de Santo Domingo es una de las estructuras defensivas que forman parte de las murallas de Cartagena y se encuentra en el Centro Histórico, en el sector cercano a la Plaza de Santo Domingo. Los baluartes eran salientes de la muralla, de forma angular, que permitían colocar artillería y tener visión amplia del mar y de los accesos a la ciudad, además de cubrir los tramos vecinos del muro. Este, como el resto del sistema defensivo, se construyó entre los siglos XVI y XVIII y hace parte del conjunto declarado Patrimonio de la Humanidad por la UNESCO en 1984. Hoy se puede caminar sobre la muralla en este tramo y observar el mar Caribe desde lo alto.",
+    "latitude": 10.4244268791905,
+    "longitude": -75.55420037615,
+    "photo_by": "Nota. Adaptado de Baluarte de Santo Domingo, de fortificacionescartagena, 2026, https://fortificacionescartagena.com.co/es/destination/baluarte-de-santo-domingo/"
+  },
+  {
+    "id": 27,
+    "name": "Casa Museo Rafael Núñez",
+    "category": "Museo",
+    "sector_zone": "El Cabrero",
+    "description": "La Casa Museo Rafael Núñez está en el barrio El Cabrero, frente al mar, y fue la residencia de Rafael Núñez (1825-1894), presidente de Colombia en varios periodos, inspirador de la Constitución de 1886 y autor de la letra del Himno Nacional. Murió en Cartagena en 1894. La casa es de madera, de estilo republicano caribeño, con amplias galerías y balcones, y conserva muebles, documentos, fotografías y objetos personales que permiten conocer la vida del político, poeta y escritor. Junto a la casa se encuentra la Ermita del Cabrero, donde reposan sus restos.",
+    "latitude": 10.4311831133837,
+    "longitude": -75.5441165860537,
+    "photo_by": "Nota. Adaptado de Casa Museo Rafael Núñez, de viajandox, 2026, https://viajandox.com.co/cartagena-de-indias/casa-museo-rafael-nunez-A2854"
+  },
+  {
+    "id": 14,
+    "name": "Las Bóvedas de Santa Clara",
+    "category": "Fortificación",
+    "sector_zone": "Centro Histórico",
+    "description": "Las Bóvedas son una serie de galerías de piedra construidas dentro de la muralla, en el extremo norte de la ciudad amurallada, junto al baluarte de Santa Clara. Se levantaron a finales del siglo XVIII, hacia 1792, bajo la dirección del ingeniero militar Antonio de Arévalo, y suelen contarse en un total de 23. Fueron diseñadas como depósitos de armas y de provisiones y como refugio de la guarnición, y más adelante se usaron como calabozos. Hoy están ocupadas por tiendas de artesanías, joyería, camisetas y sombreros, por lo que son un lugar muy frecuentado para comprar recuerdos.",
+    "latitude": 10.4301556163727,
+    "longitude": -75.546441952059,
+    "photo_by": "Nota. Adaptado de cuartel de las Bóvedas, de fortificacionescartagena, 2021, https://fortificacionescartagena.com.co/es/blog-post/con-inversion-de-mincultura-la-etcar-realizara-obras-de-conservacion-en-el-cuartel-de-las-bovedas/"
+  },
+  {
+    "id": 16,
+    "name": "Fuerte San Fernando de Bocachica",
+    "category": "Fortaleza",
+    "sector_zone": "Isla de Tierra Bomba",
+    "description": "El Fuerte San Fernando de Bocachica está en la isla de Tierra Bomba, en el estrecho de Bocachica, la entrada principal a la bahía de Cartagena. Se construyó a mediados del siglo XVIII, después del asedio inglés de 1741, para reforzar la defensa de ese paso estratégico. Estaba ubicado frente al Fuerte San José, de modo que ambos protegían el canal con fuego cruzado; entre los dos se tendía una cadena para cerrar el paso a las naves enemigas. Su diseño incluye baluartes, baterías, fosos, cuarteles y una gran plaza de armas, con muros de piedra coralina.",
+    "latitude": 10.3192369669284,
+    "longitude": -75.5811890574554,
+    "photo_by": "Nota. Adaptado de Fuerte de San Fernando, de fortificacionescartagena, 2026, https://fortificacionescartagena.com.co/es/destination/6275/"
+  },
+  {
+    "id": 17,
+    "name": "Fuerte San José de Bocachica",
+    "category": "Fortaleza",
+    "sector_zone": "Isla de Tierra Bomba",
+    "description": "El Fuerte San José de Bocachica se encuentra en el extremo sur de la isla de Tierra Bomba, en el estrecho de Bocachica, frente al Fuerte San Fernando. Ambos fuertes vigilaban el principal canal de entrada a la bahía de Cartagena. El original fue arrasado durante el asedio inglés de 1741, y a mediados del siglo XVIII fue reconstruido como parte del reforzamiento general de la defensa del puerto. Su disposición, en conjunto con San Fernando, permitía el fuego cruzado sobre las embarcaciones que intentaran entrar, y una cadena atravesaba el canal para impedir su paso. Es de menor tamaño que San Fernando, pero tiene un entorno muy agradable, con vistas a la bahía y al mar abierto.",
+    "latitude": 10.3142464347691,
+    "longitude": -75.578406649034,
+    "photo_by": "Nota. Adaptado de Fuerte de San José, de fortificacionescartagena, 2026, https://fortificacionescartagena.com.co/es/destination/fuerte-de-san-jose/"
+  },
+  {
+    "id": 15,
+    "name": "Fuerte de San Sebastián del Pastelillo",
+    "category": "Fortaleza",
+    "sector_zone": "Manga",
+    "description": "El Fuerte de San Sebastián del Pastelillo se encuentra en el barrio Manga, sobre la bahía de Cartagena, y cierra por el costado de la bahía el sistema defensivo de la ciudad, junto con la muralla y los fuertes de la entrada. Su origen se remonta al siglo XVII, y fue reconstruido y reforzado en el XVIII, cuando se consolidó la defensa del puerto después del asedio de 1741. Estaba pensado para cruzar fuegos con otras fortificaciones y proteger el acceso interior de la bahía. Hoy lo ocupa el Club de Pesca de Cartagena.",
+    "latitude": 10.4139882418229,
+    "longitude": -75.5437145028274,
+    "photo_by": "Nota. Adaptado de Fuerte de San Sebastián del Pastelillo, de eventario, 2026, https://eventario.co/places/fuerte-de-san-sebastian-del-pastelillo/"
+  },
+  {
+    "id": 22,
+    "name": "Iglesia de San Toribio",
+    "category": "Iglesia",
+    "sector_zone": "San Diego",
+    "description": "La Iglesia de Santo Toribio de Mogrovejo está en el barrio de San Diego, en la esquina de la Plaza Fernández de Madrid. Es famosa por su techo de madera de estilo mudéjar y por conservar el único retablo barroco de la ciudad, según la información oficial de turismo de Colombia. Fue declarada monumento nacional en 1995. Su fachada amarilla y blanca contribuye al encanto del barrio de San Diego.",
+    "latitude": 10.426866737916,
+    "longitude": -75.548452761839,
+    "photo_by": "Nota. Adaptado de Iglesia de Santo Toribio de Mogrovejo, de Centro Virtual Cervantes, 2026, https://cvc.cervantes.es/artes/ciudades_patrimonio/cartagena_indias/paseo/igl_mogrovejo.htm"
+  },
+  {
+    "id": 20,
+    "name": "Iglesia de Santo Domingo",
+    "category": "Iglesia",
+    "sector_zone": "Centro Histórico",
+    "description": "La Iglesia de Santo Domingo, en la plaza del mismo nombre en el Centro Histórico, está entre los templos más antiguos de Cartagena. Pertenece a la orden de los dominicos, que se establecieron en la ciudad en el siglo XVI; la iglesia original, de 1539 según algunas fuentes, sufrió daños, y el templo actual se consolidó durante el siglo XVII. Tiene un exterior sobrio, de piedra, con grandes contrafuertes en el costado lateral, rasgo muy característico, y un interior con bóvedas y retablos. Anexo a la iglesia está el antiguo convento dominico. Frente a ella se extiende la Plaza de Santo Domingo, famosa por la escultura de Botero y por su ambiente de cafés y restaurantes.",
+    "latitude": 10.4242562469776,
+    "longitude": -75.5522353129233,
+    "photo_by": "Nota. Adaptado de Iglesia Santo Domingo, de viajandox, 2026, https://viajandox.com.co/cartagena-de-indias/iglesia-santo-domingo-A2849"
+  },
+  {
+    "id": 26,
+    "name": "Museo Naval del Caribe",
+    "category": "Museo",
+    "sector_zone": "Centro Histórico",
+    "description": "El Museo Naval del Caribe, vinculado a la Armada de Colombia, se ubica en el Centro Histórico de Cartagena y cuenta la historia marítima y naval de la ciudad y del mar Caribe. Sus salas recorren el papel de Cartagena como puerto clave del imperio español, los ataques de piratas y corsarios, el sitio de 1741 y la construcción de las fortificaciones, además de la historia de la navegación y de la Armada colombiana. Reúne maquetas de barcos, mapas, instrumentos de navegación, armas y otros objetos relacionados con el mar.",
+    "latitude": 10.421840344543,
+    "longitude": -75.5521046917846,
+    "photo_by": "Nota. Adaptado de Museo Naval del Caribe – Cartagena de indias, de noticartagena, 2026, https://noticartagena.com.co/museo-naval-del-caribe-cartagena/"
+  },
+  {
+    "id": 42,
+    "name": "Oceanario Islas del Rosario",
+    "category": "Atracción",
+    "sector_zone": "Isla Grande, Islas del Rosario",
+    "description": "El Oceanario Islas del Rosario es un centro de exhibición y de educación ambiental ubicado en el archipiélago del Rosario, sobre el mar Caribe. Muestra la fauna marina de la región, como tiburones, rayas, tortugas y diversos peces, en estanques y lagunas marinas, y también ofrece espectáculos y actividades guiadas.",
+    "latitude": 10.1773380060246,
+    "longitude": -75.7715620261402,
+    "photo_by": "Nota. Adaptado de Oceanarium, de hotel isla del encanto, 2026, https://www.isladelencanto.com.co/atracciones/oceneario"
+  },
+  {
+    "id": 24,
+    "name": "Palacio de la Inquisición",
+    "category": "Museo",
+    "sector_zone": "Centro Histórico",
+    "description": "El Palacio de la Inquisición se encuentra frente a la Plaza de Bolívar, en el Centro Histórico. El Tribunal del Santo Oficio funcionó en la ciudad desde 1610 hasta la independencia, y la edificación actual, de estilo barroco, se terminó en el siglo XVIII. Su portada de piedra, con un escudo y un gran portón de madera, es muy fotografiada. Hoy alberga el Museo Histórico de Cartagena, que presenta objetos de la época precolombina, colonial e independentista, además de instrumentos de tortura que se usaban en los procesos inquisitoriales. Su patio interior, con arcadas y balcones de madera, permite entender la arquitectura de las grandes casonas de la ciudad. En su interior también se puede encontrar el archivo histórico de la ciudad, lugar de libre acceso en el que reposan importantes registros y documentos históricos de la ciudad.",
+    "latitude": 10.4231598897101,
+    "longitude": -75.551545860499,
+    "photo_by": "Nota. Adaptado de PALACIO DE LA INQUISICION CTG, de kunapak, 2026, https://fundacionppp.kunapak.com/colombia/el-caribe/cartagena/atracciones/441-palacio-de-la-inquisicion-ctg"
+  },
+  {
+    "id": 37,
+    "name": "Playa de Crespo",
+    "category": "Playa",
+    "sector_zone": "Crespo",
+    "description": "Crespo es un barrio de Cartagena ubicado al norte del Centro, cerca del aeropuerto Rafael Núñez, que da nombre a una playa urbana larga y abierta, de arena oscura. En ella hay vendedores de comida y bebidas, así como restaurantes y negocios sencillos a lo largo de la costa.",
+    "latitude": 10.4469553515877,
+    "longitude": -75.5230218830636,
+    "photo_by": "Nota. Adaptado de Parque Lineal Malecon de Crespo, de grupoverdeltda, 2026, https://grupoverdeltda.com/portfolio/parque-lineal-malecon-de-crespo/"
+  },
+  {
+    "id": 43,
+    "name": "Parque Nacional Natural Corales del Rosario y San Bernardo",
+    "category": "Parque natural",
+    "sector_zone": "Archipiélago",
+    "description": "El Parque Nacional Natural Corales del Rosario y San Bernardo es un área protegida del Caribe colombiano, administrada por Parques Nacionales Naturales de Colombia. Fue declarado en 1977 con el nombre de Corales del Rosario, y más tarde su territorio se amplió para incluir el archipiélago de San Bernardo. Protege arrecifes de coral, manglares, praderas de pastos marinos, playas e islotes, que sirven de hogar a numerosas especies de peces, tortugas marinas, aves y otros organismos.",
+    "latitude": 9.79216814616016,
+    "longitude": -75.8430093077054,
+    "photo_by": "Nota. Adaptado de Parque Nacional Natural Corales del Rosario y San Bernardo, de Parques Nacionales Naturales de Colombia, 2026, https://old.parquesnacionales.gov.co/portal/es/desarrollo-local-sostenible/donde-trabajamos/parque-nacional-natural-corales-del-rosario-y-san-bernardo/"
+  },
+  {
+    "id": 35,
+    "name": "Playa de Castillogrande",
+    "category": "Playa",
+    "sector_zone": "Castillogrande",
+    "description": "Castillogrande es un barrio residencial y exclusivo en la punta de la península de Bocagrande, con edificios modernos, zonas verdes y restaurantes. Allí se encuentra el Club Naval, y el sector sirve de acceso a la bahía de Cartagena. Su playa es tranquila, de aguas calmadas, más serena y menos concurrida que la de Bocagrande, y se usa sobre todo para pasear, descansar o hacer deporte al aire libre. Desde allí se tienen buenas vistas de la bahía y del Centro Histórico.",
+    "latitude": 10.3938696327739,
+    "longitude": -75.5534868495131,
+    "photo_by": "Nota. Adaptado de Playas de Castillogrande, de tierrabombacartagena, 2018, https://www.tierrabombacartagena.com/cartagena/playas-de-castillogrande/"
+  },
+  {
+    "id": 34,
+    "name": "Playa de El Laguito",
+    "category": "Playa",
+    "sector_zone": "El Laguito",
+    "description": "El Laguito es un sector turístico de Cartagena, ubicado entre Bocagrande y Castillogrande, sobre la península. Su playa es tranquila, de aguas calmadas y poco profundas, y se encuentra frente a una zona de hoteles de lujo, apartamentos y restaurantes. El ambiente presenta menos tráfico peatonal y menos vendedores que en Bocagrande.",
+    "latitude": 10.394615213188,
+    "longitude": -75.5572414368528,
+    "photo_by": "Nota. Adaptado de Playas de El Laguito, de tierrabombacartagena, 2018, https://www.tierrabombacartagena.com/cartagena/playas-de-el-laguito/"
+  },
+  {
+    "id": 36,
+    "name": "Playa de Marbella",
+    "category": "Playa",
+    "sector_zone": "Marbella",
+    "description": "Marbella es un barrio al norte del Centro Histórico, entre la ciudad amurallada y el sector de Crespo, con una playa urbana, de arena oscura y aguas calmadas. Su ambiente es más local y menos turístico que el de Bocagrande. Hay vendedores de fritos, bebidas y mariscos, y algunos restaurantes sencillos a lo largo de la costa, además de espacios para caminar y practicar deporte.",
+    "latitude": 10.4351436113827,
+    "longitude": -75.5393336721424,
+    "photo_by": "Nota. Adaptado de Playas de Marbella, de tripadvisor, 2026, https://www.tripadvisor.co/Attraction_Review-g297476-d10417082-Reviews-Playas_de_Marbella-Cartagena_Cartagena_District_Bolivar_Department.html"
+  },
+  {
+    "id": 6,
+    "name": "Plaza de la Trinidad",
+    "category": "Plaza",
+    "sector_zone": "Getsemaní",
+    "description": "La Plaza de la Trinidad es el corazón social de Getsemaní, el barrio que históricamente quedó por fuera de las murallas y que fue hogar de artesanos y de población trabajadora. Está frente a la Iglesia de la Santísima Trinidad, templo construido en el siglo XVII, y es un escenario cotidiano de encuentro: allí se reúnen vecinos, músicos, vendedores de comida callejera y visitantes. En la plaza hay placas que recuerdan a Pedro Romero y a los Lanceros de Getsemaní, protagonistas del movimiento que impulsó la independencia de Cartagena en noviembre de 1811. Durante el día es tranquila, pero en la noche se llena de gente, música y vida nocturna. Alrededor abundan bares, restaurantes, hostales y murales de arte urbano que reflejan la transformación reciente del barrio. Siendo característico de esta plaza los puestos de comida callejera que durante la noche y hasta altas horas de la madrugada ofrecen una amplia variedad de ofertas gastronómicas a bajo costo para los turistas y personas que salen de fiesta por este sector.",
+    "latitude": 10.4205907565066,
+    "longitude": -75.5453579342271,
+    "photo_by": "Nota. Adaptado de Plaza de la Trinidad Cartagena de indias, de noticartagena, 2018, https://noticartagena.com.co/plaza-de-la-trinidad-cartagena-de-indias/"
+  },
+  {
+    "id": 4,
+    "name": "Plaza de San Pedro Claver",
+    "category": "Plaza",
+    "sector_zone": "Centro Histórico",
+    "description": "La Plaza de San Pedro Claver se encuentra situada frente a la Iglesia y Convento de San Pedro Claver y junto a la Plaza de la Aduana. Debe su nombre al jesuita español Pedro Claver (1580-1654), quien vivió en Cartagena y es recordado por asistir a las personas esclavizadas que llegaban por su puerto. El entorno conserva la arquitectura colonial de la ciudad amurallada, con muros de piedra, portones de madera y balcones.",
+    "latitude": 10.4219399033423,
+    "longitude": -75.5509071141653,
+    "photo_by": "Nota. Adaptado de Plaza de San Pedro Claver - Cartagena de Indias, de noticartagena, 2018, https://noticartagena.com.co/plaza-san-pedro-claver-cartagena/"
+  },
+  {
+    "id": 39,
+    "name": "Playa de Punta Arenas",
+    "category": "Playa",
+    "sector_zone": "Isla de Tierra Bomba",
+    "description": "Punta Arenas es un poblado y playa en la isla de Tierra Bomba, frente a Cartagena, en la bahía. Se llega en lancha desde el muelle de la ciudad, en un trayecto corto. Su arena es clara y el agua es más tranquila y limpia que la de las playas urbanas, aunque no tan cristalina como la de las islas del Rosario. Cuenta con restaurantes sencillos que sirven pescado frito, sillas y sombrillas.",
+    "latitude": 10.365654168761,
+    "longitude": -75.5524533001225,
+    "photo_by": "Nota. Adaptado de Punta Arena Cartagena, de cartagena tours, 2026, https://cartagena-tours.co/punta-arena-pasadia-cartagena/"
+  },
+  {
+    "id": 19,
+    "name": "Iglesia y Convento de San Pedro Claver",
+    "category": "Iglesia",
+    "sector_zone": "Centro Histórico",
+    "description": "El complejo de San Pedro Claver, en la ciudad amurallada, fue construido por los jesuitas a partir de comienzos del siglo XVII y primero se llamó San Ignacio de Loyola. Se conoce con el nombre de San Pedro Claver porque allí vivió y murió el jesuita Pedro Claver (1654), quien dedicó su vida a atender a las personas esclavizadas que llegaban a Cartagena, y cuyos restos reposan en una urna en el altar mayor de la iglesia. El convento tiene un claustro de dos plantas, con patio central, y alberga un museo con arte religioso, piezas precolombinas y arte africano contemporáneo.",
+    "latitude": 10.4217501866177,
+    "longitude": -75.5510225264868,
+    "photo_by": "Nota. Adaptado de Santuario Museo San Pedro Claver, de sanpedroclaver, 2026, https://sanpedroclaver.co/sobre-el-museo/"
+  },
+  {
+    "id": 5,
+    "name": "Plaza de Santo Domingo",
+    "category": "Plaza",
+    "sector_zone": "Centro Histórico",
+    "description": "La Plaza de Santo Domingo recibe su nombre de la Iglesia de Santo Domingo, templo de la orden dominica que domina uno de sus costados y se cuenta entre los más antiguos de la ciudad. Su rasgo más conocido es la escultura en bronce \"Mujer reclinada\", obra de Fernando Botero. Alrededor se alinean casonas coloniales con balcones, convertidas en restaurantes, bares, cafés y tiendas.",
+    "latitude": 10.4243371869747,
+    "longitude": -75.5519676258175,
+    "photo_by": "Nota. Adaptado de The Story of Plaza Santo Domingo Cartagena, de cartagenadreams, 2026, https://cartagenadreams.com/explore-cartagena/history-architecture/the-story-of-plaza-santo-domingo-cartagena/https://noticartagena.com.co/plaza-san-pedro-claver-cartagena/"
+  },
+  {
+    "id": 23,
+    "name": "Convento de Nuestra Señora de la Candelaria (La Popa)",
+    "category": "Iglesia / Mirador",
+    "sector_zone": "Cerro de la Popa",
+    "description": "El Convento de la Popa se levanta en la cima del Cerro de la Popa, a unos 150 metros de altura, y es el punto elevado más conocido de Cartagena. Fue fundado en 1607 por el fraile agustino Alonso de la Cruz Paredes, en un sitio que antes tenía una ermita, y está dedicado a la Virgen de la Candelaria, cuya festividad se celebra el 2 de febrero. El conjunto tiene un patio central con arcadas, flores y una capilla, además de un pequeño museo. Desde allí se tiene una vista panorámica de la ciudad, de la bahía y del Castillo de San Felipe.",
+    "latitude": 10.4192118596387,
+    "longitude": -75.5255254428535,
+    "photo_by": "Nota. Adaptado deCerro de La Popa, de viajandox, 2026, https://viajandox.com.co/cartagena-de-indias/cerro-de-la-popa-A2748"
+  },
+  {
+    "id": 2,
+    "name": "Plaza de los Coches",
+    "category": "Plaza",
+    "sector_zone": "Centro Histórico",
+    "description": "La Plaza de los Coches oficialmente Plaza del Ecuador ubicada justo detrás de la Torre del Reloj en la entrada principal de la ciudad amurallada. Conocida en la época colonial como Plaza de los Esclavos, por haber funcionado como mercado de personas esclavizadas, adoptó su nombre popular debido a la tradicional parada de carruajes que parten desde allí. Presidida en el centro por el monumento en bronce al fundador Pedro de Heredia, está rodeada de coloridas casonas con balcones de madera, bares, restaurantes y el Portal de los Dulces, una galería de arcos donde se venden delicias típicas como cocadas, bolas de tamarindo y muñequitas de leche. Los coches o carruajes que parten de esta plaza eran antiguamente vehículos de tracción animal tirados por caballos, los cuales fueron prohibidos y reemplazados por carruajes eléctricos a partir del 29 de diciembre de 2025, debido a una sentencia constitucional y en pro de los derechos animales. En esta plaza se realizan varias actividades culturales y de celebración en el marco de las fiestas de independencia, entre ellas la Noche de Candelas y Jolgorio de Tambores.",
+    "latitude": 10.4231847072402,
+    "longitude": -75.5493172489087,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 3,
+    "name": "Plaza de la Aduana",
+    "category": "Plaza",
+    "sector_zone": "Centro Histórico",
+    "description": "La Plaza de la Aduana, ubicada en el sector sur de la Ciudad Amurallada cerca de la bahía, es la plaza más grande y antigua del Centro Histórico de Cartagena de Indias. Concebida como uno de los primeros espacios públicos de la ciudad y punto clave para el control comercial y administrativo en la época colonial, está bordeada por la histórica Casa de la Aduana. Presidida por la estatua en mármol de Cristóbal Colón inaugurada en octubre de 1894, este amplio espacio peatonal de acceso libre, rodeado de calles empedradas y arquitectura colonial, es hoy escenario habitual de actividades culturales. Actualmente, es el centro del poder distrital, debido a que se encuentra la sede de la alcaldía de Cartagena de Indias; no se evidenciaron muchas actividades turísticas en esta plaza ni una gran afluencia de personas durante las visitas realizadas. En esta plaza se encuentra el edificio Andian, construido en 1929, símbolo en su momento de la modernidad y el progreso de la ciudad; ha estado siempre rodeado de controversia y opiniones divididas debido al contraste con la arquitectura colonial de la ciudad y a la ruptura visual y patrimonial de la ciudad amurallada.",
+    "latitude": 10.4221616306645,
+    "longitude": -75.5503191669954,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 7,
+    "name": "Plaza de San Diego",
+    "category": "Plaza",
+    "sector_zone": "San Diego",
+    "description": "La Plaza de San Diego se ubica sobre la calle 39, en el barrio de San Diego, en la parte norte de la ciudad antigua. Alrededor se encuentran restaurantes y bares con terrazas, además de tiendas de artesanías. San Diego es considerado uno de los barrios más coloridos y fotogénicos de la ciudad, y se recorre con facilidad a pie. Está a poca distancia de las murallas y de la Plaza Fernández de Madrid. A un lado de la plaza se encuentra el antiguo convento de San Diego, construido en 1608; al otro lado de la plaza se ubica el antiguo convento de Santa Clara o Las Clarisas, fundado en 1621. Ambos han estado rodeados de misterios y leyendas de disputas y luchas conectaban estos dos antiguos conventos; en el antiguo convento de las clarisas, actual hotel Sofitel Legend Santa Clara Cartagena, se pueden encontrar criptas y tumbas de la época colonial, las cuales inspiraron al nobel Gabriel García Márquez a escribir su novela \"Del amor y otros demonios\".",
+    "latitude": 10.4281040812154,
+    "longitude": -75.547566883424,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 8,
+    "name": "Parque Fernández de Madrid",
+    "category": "Parque",
+    "sector_zone": "Centro Histórico",
+    "description": "El Parque o Plaza Fernández de Madrid está en el barrio de San Diego, dentro de la ciudad amurallada, justo frente a la Iglesia de Santo Toribio de Mogrovejo. Recibió su nombre el 19 de febrero de 1889, al cumplirse cien años del nacimiento de José Fernández Madrid, cartagenero, médico, escritor y político, firmante del acta de independencia de Cartagena del 11 de noviembre de 1811 y presidente de las Provincias Unidas de la Nueva Granada. En el centro del parque se levanta un monumento en su honor. En el pasado se conoció como Plaza de los Jagüeyes y Plaza de Santo Toribio. Durante las visitas a la plaza no se observó una gran cantidad de personas o turistas, es una plza tranquila rodeada de arboles y sillas para descansar, se pueden observar una gran cantidad de palomas, especialmente sobre la estatua y a sus alrededores.",
+    "latitude": 10.4260345347897,
+    "longitude": -75.5477184932722,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 9,
+    "name": "Camellón de los Mártires",
+    "category": "Plaza",
+    "sector_zone": "Centro",
+    "description": "El Camellón de los Mártires es un paseo ubicado al costado del parque Centenario. Su nombre rinde homenaje a las y los patriotas fusilados en 1816, durante la reconquista española comandada por Pablo Morillo, que cobró la vida de numerosos líderes de la independencia. El espacio incluye monumentos y placas conmemorativas, fuentes, bancas y jardines, y se conecta con el Muelle de los Pegasos. Lugar de importancia histórica debido a ser el puente o la conexión entre el barrio de Getsemaní, zona donde se gestó, organizó y partió el movimiento independentista de la ciudad, y la ciudad amurallada o centro histórico, en donde se encontraba la élite de la época y las autoridades coloniales, lugar donde culminó el movimiento independentista el 11 de noviembre de 1811.",
+    "latitude": 10.4222616842755,
+    "longitude": -75.5483106401215,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 10,
+    "name": "Muelle de los Pegasos",
+    "category": "Plaza",
+    "sector_zone": "Centro",
+    "description": "El muelle de los Pegasos está junto a la Torre del Reloj. Su nombre viene del monumento de los Pegasos, un conjunto de caballos alados que se volvió símbolo del sector. La escultura actual fue donada por el escultor Héctor Lombana en junio de 1992. El muelle sirvió como puerto de cabotaje a comienzos del siglo XX y fue remodelado en la década de 1920. Hoy es un lugar de paso y de descanso, con vista a las lanchas y a la bahía. Junto al centro de convenciones de la ciudad, es el principal muelle del que salen las embarcaciones hacia las islas del Rosario y Barú, al igual que lanchas o yates que realizan recorridos nocturnos por la bahía de Cartagena.",
+    "latitude": 10.4216255532907,
+    "longitude": -75.5497200493543,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 11,
+    "name": "Castillo San Felipe de Barajas",
+    "category": "Fortaleza",
+    "sector_zone": "Cerro San Lázaro",
+    "description": "El Castillo de San Felipe de Barajas se alza sobre el cerro de San Lázaro y es la mayor fortaleza que construyeron los españoles en sus colonias de América. Su construcción comenzó en el siglo XVI y se amplió en etapas durante el XVII y, de manera decisiva, en el XVIII, bajo la dirección de ingenieros militares como Antonio de Arévalo. Su diseño aprovecha la altura del cerro, con terrazas, baterías y un laberinto de túneles subterráneos construidos para que cualquier sonido se transmitiera rápidamente por sus galerías, lo que facilitaba la defensa. En 1741 resistió el asedio del almirante británico Edward Vernon, episodio asociado al marino Blas de Lezo. Forma parte del conjunto declarado Patrimonio de la Humanidad por la UNESCO en 1984. Desde sus plataformas se tiene una amplia vista de la ciudad.",
+    "latitude": 10.4224704306331,
+    "longitude": -75.5394496353589,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 12,
+    "name": "Murallas de Cartagena",
+    "category": "Fortificación",
+    "sector_zone": "Centro Histórico",
+    "description": "Las Murallas de Cartagena, su construcción se extendió desde finales del siglo XVI hasta el XVIII, como respuesta a los ataques de piratas y corsarios, entre ellos el de Francis Drake en 1586. En la obra participaron ingenieros militares como Bautista Antonelli, y fue un esfuerzo de varias generaciones. El recinto rodea gran parte del Centro Histórico con baluartes, garitas, puertas y troneras. Pueden recorrerse caminando con vistas al mar y a los tejados coloniales.",
+    "latitude": 10.429599238129,
+    "longitude": -75.5449293758407,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 18,
+    "name": "Catedral Metropolitana Santa Catalina de Alejandría",
+    "category": "Iglesia",
+    "sector_zone": "Centro Histórico",
+    "description": "La Catedral de Cartagena, dedicada a Santa Catalina de Alejandría, está en la ciudad amurallada, frente a la Plaza de Bolívar. Su construcción comenzó en 1575 y se terminó en 1612. Fue dañada por los cañonazos de Francis Drake en 1586 y debió repararse. Su aspecto exterior es sobrio, de piedra, con una torre de campanario que se destaca en el paisaje de la ciudad amurallada; el interior es amplio, de tres naves. Es sede de la arquidiócesis de Cartagena y uno de los templos más importantes de la ciudad. Hace parte del conjunto patrimonial declarado por la UNESCO en 1984. Actualmente, se ha extendido la fama de la catedral debido a la \"puerta del amor\", creencia ampliamente extendida por redes sociales entre turistas y lugareños. Esta práctica, realizada principalmente por mujeres, consiste en tocar la puerta principal de la catedral y sus aldabones o estoperoles, con la creencia de que esto les ayudará a encontrar pareja, consolidar su relación o contraer matrimonio.",
+    "latitude": 10.4236390900889,
+    "longitude": -75.5506714960742,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 21,
+    "name": "Iglesia de la Santísima Trinidad",
+    "category": "Iglesia",
+    "sector_zone": "Getsemaní",
+    "description": "La Iglesia de la Santísima Trinidad se encuentra en Getsemaní, frente a la plaza de la Trinidad, y es el templo principal de este barrio. Fue construida durante el siglo XVII, en un sector que quedaba fuera de las murallas, y su aspecto sencillo refleja el carácter popular de Getsemaní. La iglesia está asociada con la historia del barrio, que tuvo un papel destacado en el proceso de independencia: en las calles y en la plaza se movilizaron los Lanceros de Getsemaní, liderados por Pedro Romero, en 1811. Por su ubicación sobre la plaza, la iglesia es el telón de fondo de la vida social del barrio.",
+    "latitude": 10.4204872306785,
+    "longitude": -75.5454302197254,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 25,
+    "name": "Museo del Oro Zenú",
+    "category": "Museo",
+    "sector_zone": "Centro Histórico",
+    "description": "El Museo del Oro Zenú, administrado por el Banco de la República, está en el Centro Histórico de Cartagena y exhibe una muestra de la orfebrería y la cerámica de la cultura zenú, que habitó las llanuras de los ríos Sinú y San Jorge, en el Caribe colombiano, antes de la llegada de los españoles. Entre las piezas se encuentran narigueras, orejeras, collares, pectorales y figuras de oro, hechas con técnicas como la filigrana. También hay objetos de cerámica y textiles que muestran la vida cotidiana y las creencias de ese pueblo.",
+    "latitude": 10.423108408916,
+    "longitude": -75.5508695154447,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 28,
+    "name": "Torre del Reloj",
+    "category": "Monumento",
+    "sector_zone": "Centro Histórico",
+    "description": "La Torre del Reloj es la entrada principal al Centro Histórico de Cartagena y el símbolo más reconocible de la ciudad. Se levanta en el sitio de la antigua puerta llamada Boca del Puente, que comunicaba el recinto amurallado con el barrio de Getsemaní. La torre y su reloj actuales datan del siglo XIX y han sido restaurados en varias ocasiones. Tiene tres arcos en la base y un cuerpo superior con el reloj, y al cruzarla se llega a la Plaza de los Coches y a los portales de los dulces. Frente a ella están el Muelle de los Pegasos y el Camellón de los Mártires.",
+    "latitude": 10.4229744334962,
+    "longitude": -75.5492219801125,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 29,
+    "name": "Ciudad Amurallada",
+    "category": "Barrio histórico",
+    "sector_zone": "Centro Histórico",
+    "description": "La Ciudad Amurallada es el casco antiguo de Cartagena, rodeado por las murallas coloniales construidas entre los siglos XVI y XVIII. Incluye sectores como el Centro y San Diego, con calles estrechas, casas coloniales de balcones floridos, plazas, iglesias, conventos y palacios. Junto con sus fortificaciones, fue declarada Patrimonio de la Humanidad por la UNESCO en 1984. Es una zona residencial y turística, con hoteles boutique, restaurantes, tiendas, museos y galerías.",
+    "latitude": 10.424295484817,
+    "longitude": -75.5503742127461,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 30,
+    "name": "Getsemaní",
+    "category": "Barrio histórico",
+    "sector_zone": "Getsemaní",
+    "description": "Getsemaní es un barrio histórico situado fuera de las murallas, junto a la Ciudad Amurallada y conectado con ella por la Puerta del Reloj. Durante la colonia fue un sector de artesanos, trabajadores y población esclava afrodescendiente, tuvo un papel clave en la independencia de Cartagena en 1811, gracias a los Lanceros de Getsemaní liderados por Pedro Romero. Hoy es famoso por sus calles coloridas, sus murales de arte urbano, sus casas de fachadas vivas, sus bares, restaurantes y hostales, y por su ambiente bohemio, popular y joven. Su centro es la Plaza de la Trinidad, donde se reúnen vecinos y visitantes.",
+    "latitude": 10.4218747190345,
+    "longitude": -75.5471239452384,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 31,
+    "name": "Barrio San Diego",
+    "category": "Barrio histórico",
+    "sector_zone": "San Diego",
+    "description": "El barrio San Diego está en la parte norte de la Ciudad Amurallada y se considera uno de los sectores más pintorescos y mejor conservados. Durante la colonia fue un barrio de familias de clase media, militares y artistas. Se organiza en torno a la Plaza de San Diego, con su convento del siglo XVII, y la Plaza Fernández de Madrid, junto a la Iglesia de Santo Toribio. Sus calles son más tranquilas que las del Centro, con casas coloridas, balcones, galerías, cafés, restaurantes y tiendas. Por su cercanía con las murallas, el barrio permite caminar hasta los baluartes y ver el atardecer sobre el mar.",
+    "latitude": 10.4279992822632,
+    "longitude": -75.5474847535396,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 32,
+    "name": "Mercado de Bazurto",
+    "category": "Mercado",
+    "sector_zone": "Bazurto",
+    "description": "El Mercado de Bazurto es el principal mercado popular de Cartagena y uno de los centros de abastecimiento más importantes de la ciudad. Allí se venden pescado y mariscos frescos, frutas tropicales, verduras, carnes, especias, granos, hierbas medicinales, utensilios de cocina y ropa, en un ambiente de mucho movimiento, ruido y color. También hay puestos de comida donde se sirven platos caribeños, como la fritura de pescado, el arroz con coco y las cazuelas de mariscos. Es un lugar donde se aprecia la vida cotidiana de los cartageneros y la gastronomía local lejos de los circuitos más turísticos.",
+    "latitude": 10.4134477407804,
+    "longitude": -75.5240062797175,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 33,
+    "name": "Playa de Bocagrande",
+    "category": "Playa",
+    "sector_zone": "Bocagrande",
+    "description": "Bocagrande es la zona de playa más conocida de Cartagena y ocupa una península larga y estrecha al sur del Centro Histórico, con una franja de edificios altos, hoteles, apartamentos, restaurantes y centros comerciales. Su playa es de arena clara y aguas tranquilas pero no cristalinas, y está llena de vendedores ambulantes, sillas, sombrillas y puestos de comida.",
+    "latitude": 10.4028472521122,
+    "longitude": -75.5570988308387,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 38,
+    "name": "Playa de La Boquilla",
+    "category": "Playa",
+    "sector_zone": "La Boquilla",
+    "description": "La Boquilla es un pueblo de pescadores al norte de Cartagena, junto al mar Caribe y a la Ciénaga de la Virgen, habitado por comunidades afrodescendientes con fuerte tradición pesquera y cultural. Su playa es larga, de arena oscura y oleaje moderado, con restaurantes de pescado frito, patacones y arroz con coco, y con sillas y sombrillas a lo largo de la orilla. Desde allí se organizan paseos en canoa por los manglares de la ciénaga, donde se pueden ver aves y conocer los ecosistemas del sector.",
+    "latitude": 10.4781209690704,
+    "longitude": -75.4956221502202,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 40,
+    "name": "Playa Blanca",
+    "category": "Playa",
+    "sector_zone": "Isla de Barú",
+    "description": "Playa Blanca se encuentra en la isla de Barú, al sur de Cartagena, y es una de las playas más famosas de la región. Su arena es blanca y fina, y el agua es de un tono turquesa, tranquila y poco profunda, aunque la afluencia de visitantes es muy alta, sobre todo en temporada. Se puede llegar por tierra o en lancha, y el ambiente es muy animado, con vendedores de comida, bebidas y masajes, restaurantes sencillos y servicios de alojamiento en cabañas o hamacas. Además de nadar, se pueden hacer paseos en lancha y practicar snorkel.",
+    "latitude": 10.2213827390656,
+    "longitude": -75.610103005697,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 41,
+    "name": "Islas del Rosario",
+    "category": "Isla / Naturaleza",
+    "sector_zone": "Archipiélago",
+    "description": "Las Islas del Rosario son un archipiélago de pequeñas islas e islotes frente a la costa de Cartagena, en el mar Caribe, conocido por sus aguas transparentes, sus arrecifes de coral y sus playas de arena blanca. Se llega en lancha desde Cartagena, y son uno de los destinos de excursión más populares de la región, con opciones de snorkel, buceo, paseos en bote, visitas a islotes y almuerzos de pescado fresco. Forman parte del Parque Nacional Natural Corales del Rosario y San Bernardo, un área protegida que resguarda arrecifes, manglares y praderas marinas. Algunas islas tienen hoteles, cabañas o clubes de playa.",
+    "latitude": 10.1969665216867,
+    "longitude": -75.7604510039791,
+    "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 45,
+    "name": "Cerro de la Popa",
+    "category": "Mirador",
+    "sector_zone": "La Popa",
+    "description": "El Cerro de la Popa es una colina de unos 150 metros de altura, la mayor elevación del casco urbano de Cartagena, y su nombre se debe a que su forma recuerda la popa de un barco. Desde su cima se tiene una de las mejores vistas panorámicas de la ciudad: el Centro Histórico, los edificios de Bocagrande, la bahía, el Castillo de San Felipe y el mar Caribe. En su cima está el Convento de la Candelaria, fundado en 1607, un lugar de peregrinación y de tradición religiosa.",
+    "latitude": 10.4260865560442,
+    "longitude": -75.5241715380985,
+    "photo_by": "Carlos Ospina López"
+  }
+]
