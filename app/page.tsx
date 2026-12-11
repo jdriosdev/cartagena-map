@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 
 type PointOfInterest = {
   id: number;
@@ -15,6 +15,9 @@ type PointOfInterest = {
   photo_by: string;
 };
 
+ 
+
+
 const CartagenaMap = dynamic(() => import("./CartagenaMap"), {
   ssr: false,
   loading: () => <div className="map-loading">Loading Cartagena…</div>,
@@ -23,6 +26,12 @@ const CartagenaMap = dynamic(() => import("./CartagenaMap"), {
 export default function Home() {
   const [points, setPoints] = useState<PointOfInterest[]>([]);
   const [selected, setSelected] = useState<PointOfInterest | null>(null);
+
+const sectionRef = useRef(null);
+
+  const scrollToSection = () => {
+    sectionRef.current?.scrollIntoView({ behavior: "smooth" });
+  };
 
   useEffect(() => {
     fetch("/destinos_turisticos_2.json")
@@ -35,7 +44,7 @@ export default function Home() {
 
   return (
     <main className="landing-shell">
-      <nav className="topbar" aria-label="Main navigation">
+      <nav ref={sectionRef} className="topbar" aria-label="Main navigation">
         <a className="brand" href="#top" aria-label="Cartagena home">
           <span className="brand-mark">C</span>
           <span>CARTAGENA</span>
@@ -134,7 +143,9 @@ export default function Home() {
             className={`poi-item ${
               selected?.id === point.id ? "selected" : ""
             }`}
-            onClick={() => setSelected(point)}
+            onClick={() =>{
+              scrollToSection()
+              setSelected(point) }}
           >
             <span className="poi-number">0{index + 1}</span>
             <span className="poi-name">{point.name}</span>
