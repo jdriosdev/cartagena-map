@@ -27,7 +27,7 @@ export default function Home() {
   const [points, setPoints] = useState<PointOfInterest[]>([]);
   const [selected, setSelected] = useState<PointOfInterest | null>(null);
 
-const sectionRef = useRef(null);
+const sectionRef = useRef<HTMLElement | null>(null);
 
   const scrollToSection = () => {
     sectionRef.current?.scrollIntoView({ behavior: "smooth" });
