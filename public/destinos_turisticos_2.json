@@ -448,5 +448,35 @@
     "latitude": 10.4260865560442,
     "longitude": -75.5241715380985,
     "photo_by": "Carlos Ospina López"
+  },
+  {
+    "id": 46,
+    "name": "Parque Centenario",
+    "category": "Parque",
+    "sector_zone": "Getsemaní",
+    "description": "Se construyó en 1911, ya en la etapa republicana, para conmemorar el primer centenario de la independencia de Cartagena, por lo que al principio se llamó Parque de la Independencia. Está entre la Torre del Reloj y Getsemaní; al norte limita con el Camellón de los Mártires. Es un espacio público con canchas, esculturas y una fuente, y fue reabierto con mejoras en el alumbrado, las canchas, los muros y las esculturas.",
+    "latitude": 10.42257733,
+    "longitude": -75.54727150,
+    "photo_by": "Brenda Ríos Ramírez"
+  },
+  {
+    "id": 47,
+    "name": "Parque Apolo",
+    "category": "Parque",
+    "sector_zone": "Cabrero",
+    "description": "Fue construido en 1994 en el barrio El Cabrero, frente a la casa de Rafael Núñez, para conmemorar el centenario de la muerte del cuatro veces presidente de Colombia.",
+    "latitude": 10.43038583,
+    "longitude": -75.54431001,
+    "photo_by": "Brenda Ríos Ramírez"
+  },
+  {
+    "id": 48,
+    "name": "Playa Manzanillo",
+    "category": "Playa",
+    "sector_zone": "Manzanillo",
+    "description": "Se encuentra en el sector de Manzanillo, al norte de la ciudad, a unos 8 km del aeropuerto Rafael Núñez. Es una alternativa tranquila a las playas tradicionales: su infraestructura es más sencilla que la de otras playas de Cartagena, con arena oscura y fina, y agua calmada y clara.",
+    "latitude": 10.51430328,
+    "longitude": -75.50017200,
+    "photo_by": "Brenda Ríos Ramírez"
   }
 ]
