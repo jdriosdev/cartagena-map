@@ -3,12 +3,7 @@ import Navigation from "../Navigation";
 import alojamientos from "./alojamientos.json";
 
 
-
-
 export default function AlojamientosPage() {
-
-
-
 
 
   return (
