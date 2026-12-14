@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useEffect, useState, useRef } from "react";
+import Navigation from "./Navigation";
 
 type PointOfInterest = {
   id: number;
@@ -44,22 +45,8 @@ const sectionRef = useRef<HTMLElement | null>(null);
 
   return (
     <main className="landing-shell">
-      <nav ref={sectionRef} className="topbar" aria-label="Main navigation">
-        <a className="brand" href="#top" aria-label="Cartagena home">
-          <span className="brand-mark">C</span>
-          <span>CARTAGENA</span>
-        </a>
-        <div className="nav-links">
-          <a className="active" href="#explore">
-            Explore
-          </a>
-          <a href="#story">Our Story</a>
-          <a href="#plan">Plan a Trip</a>
-        </div>
-        <button className="menu-button" aria-label="Open menu">
-          <span />
-          <span />
-        </button>
+      <nav ref={sectionRef}>
+        <Navigation />
       </nav>
 
       <section className="hero" id="top">
@@ -120,7 +107,7 @@ const sectionRef = useRef<HTMLElement | null>(null);
                     ? `${selected.description.slice(0, 200)}… `
                     : selected.description}
                   <Link href={`/${selected.id}`} className="read-more">
-                    Read more
+                    Leer mas
                   </Link>
                 </p>
                 <div className="place-meta">

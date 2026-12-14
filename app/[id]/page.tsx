@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import destinations from "../../public/destinos_turisticos_2.json";
 import Image from "next/image";
+import Navigation from "../Navigation";
 
 export function generateStaticParams() {
   return destinations.map(({ id }) => ({ id: String(id) }));
@@ -11,21 +12,8 @@ export function generateStaticParams() {
 export default function DestinationPage({ params }: PageProps<"/[id]">) {
   return (
     <main className="detail-shell">
-      <nav className="topbar" aria-label="Main navigation">
-        <a className="brand" href="/" aria-label="Cartagena home">
-          <span className="brand-mark">C</span>
-          <span>CARTAGENA</span>
-        </a>
-        <div className="nav-links">
-          <Link className="active" href="/">
-            Explore
-          </Link>
-          <a href="#destination-map">Location</a>
-        </div>
-        <a className="detail-back-link" href="/">
-          ← All places
-        </a>
-      </nav>
+            <Navigation />
+      
 
       <Suspense
         fallback={
