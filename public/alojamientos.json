@@ -1,7 +1,7 @@
 [
     {
         "id": 1,
-        "accommodation_name": "Hostel M & H",
+        "name": "Hostel M & H",
         "neighborhood": "Getsemaní",
         "longitude": 10.4226238278,
         "latitude": -75.5453787317,
@@ -12,7 +12,7 @@
     },
     {
         "id": 2,
-        "accommodation_name": "Los Patios hostel",
+        "name": "Los Patios hostel",
         "neighborhood": "Getsemaní",
         "longitude": 10.4225038015,
         "latitude": -75.5448279822,
@@ -23,7 +23,7 @@
     },
     {
         "id": 3,
-        "accommodation_name": "Dora Hostel",
+        "name": "Dora Hostel",
         "neighborhood": "Getsemaní",
         "longitude": 10.4203901494,
         "latitude": -75.5447381788,
@@ -34,7 +34,7 @@
     },
     {
         "id": 4,
-        "accommodation_name": "Pachamama Hostel",
+        "name": "Pachamama Hostel",
         "neighborhood": "Getsemaní",
         "longitude": 10.4189643935,
         "latitude": -75.5450056688,
@@ -45,7 +45,7 @@
     },
     {
         "id": 5,
-        "accommodation_name": "Hostel la antigua capsula",
+        "name": "Hostel la antigua capsula",
         "neighborhood": "Getsemaní",
         "longitude": 10.4185140367,
         "latitude": -75.5459856622,
@@ -56,7 +56,7 @@
     },
     {
         "id": 6,
-        "accommodation_name": "Hospedaje Siboney",
+        "name": "Hospedaje Siboney",
         "neighborhood": "Getsemaní",
         "longitude": 10.4235875321,
         "latitude": -75.5455514789,
@@ -67,7 +67,7 @@
     },
     {
         "id": 7,
-        "accommodation_name": "Mamá Wandy Hostel ",
+        "name": "Mamá Wandy Hostel ",
         "neighborhood": "Getsemaní",
         "longitude": 10.4212690684,
         "latitude": -75.5465415013,
@@ -78,7 +78,7 @@
     },
     {
         "id": 8,
-        "accommodation_name": "Nahimara champeta hostal",
+        "name": "Nahimara champeta hostal",
         "neighborhood": "Manga",
         "longitude": 10.4154791259,
         "latitude": -75.5414914632,
@@ -89,7 +89,7 @@
     },
     {
         "id": 9,
-        "accommodation_name": "Peregrinos Hostel",
+        "name": "Peregrinos Hostel",
         "neighborhood": "Manga",
         "longitude": 10.4150720016,
         "latitude": -75.5410381831,
@@ -100,7 +100,7 @@
     },
     {
         "id": 10,
-        "accommodation_name": "Casa del Puerto Hostel & Suites",
+        "name": "Casa del Puerto Hostel & Suites",
         "neighborhood": "Manga",
         "longitude": 10.4126207768,
         "latitude": -75.5399235605,
@@ -111,7 +111,7 @@
     },
     {
         "id": 11,
-        "accommodation_name": "Abel Boutique House",
+        "name": "Abel Boutique House",
         "neighborhood": "Manga",
         "longitude": 10.4162492256,
         "latitude": -75.5390956681,
@@ -122,7 +122,7 @@
     },
     {
         "id": 12,
-        "accommodation_name": "El Marques de Manga Hostal",
+        "name": "El Marques de Manga Hostal",
         "neighborhood": "Manga",
         "longitude": 10.416716699,
         "latitude": -75.5387946028,
@@ -133,7 +133,7 @@
     },
     {
         "id": 13,
-        "accommodation_name": "Isla de Manga Hostel",
+        "name": "Isla de Manga Hostel",
         "neighborhood": "Manga",
         "longitude": 10.4128118367,
         "latitude": -75.5348659146,
@@ -144,7 +144,7 @@
     },
     {
         "id": 14,
-        "accommodation_name": "Guakmaya hostal",
+        "name": "Guakmaya hostal",
         "neighborhood": "Manga",
         "longitude": 10.4136899907,
         "latitude": -75.5324944707,
@@ -155,7 +155,7 @@
     },
     {
         "id": 15,
-        "accommodation_name": "Malach Hostal",
+        "name": "Malach Hostal",
         "neighborhood": "Manga",
         "longitude": 10.4127869146,
         "latitude": -75.5348763075,
@@ -166,7 +166,7 @@
     },
     {
         "id": 16,
-        "accommodation_name": "Casa Stella Rooms",
+        "name": "Casa Stella Rooms",
         "neighborhood": "Manga",
         "longitude": 10.4084955071,
         "latitude": -75.5315399062,
@@ -177,7 +177,7 @@
     },
     {
         "id": 17,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4262569117,
         "latitude": -75.5386056518,
@@ -188,7 +188,7 @@
     },
     {
         "id": 18,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4261873043,
         "latitude": -75.5385039693,
@@ -199,7 +199,7 @@
     },
     {
         "id": 19,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.426463944,
         "latitude": -75.5388638475,
@@ -210,7 +210,7 @@
     },
     {
         "id": 20,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4264491261,
         "latitude": -75.5379066741,
@@ -221,7 +221,7 @@
     },
     {
         "id": 21,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4271658662,
         "latitude": -75.5384001749,
@@ -232,7 +232,7 @@
     },
     {
         "id": 22,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.427620177,
         "latitude": -75.5353703096,
@@ -243,7 +243,7 @@
     },
     {
         "id": 23,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4259327336,
         "latitude": -75.5353129258,
@@ -254,7 +254,7 @@
     },
     {
         "id": 24,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4258331227,
         "latitude": -75.5351892242,
@@ -265,7 +265,7 @@
     },
     {
         "id": 25,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4260193628,
         "latitude": -75.5347072002,
@@ -276,7 +276,7 @@
     },
     {
         "id": 26,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4265131806,
         "latitude": -75.5357200245,
@@ -287,7 +287,7 @@
     },
     {
         "id": 27,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4290235549,
         "latitude": -75.5375491968,
@@ -298,7 +298,7 @@
     },
     {
         "id": 28,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.429009446,
         "latitude": -75.5372794928,
@@ -309,7 +309,7 @@
     },
     {
         "id": 29,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4289135051,
         "latitude": -75.5371991555,
@@ -320,7 +320,7 @@
     },
     {
         "id": 30,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4287188013,
         "latitude": -75.5367859921,
@@ -331,7 +331,7 @@
     },
     {
         "id": 31,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4277622117,
         "latitude": -75.537672572,
@@ -342,7 +342,7 @@
     },
     {
         "id": 32,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4278101823,
         "latitude": -75.5369581435,
@@ -353,7 +353,7 @@
     },
     {
         "id": 33,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4320174611,
         "latitude": -75.536559326,
@@ -364,7 +364,7 @@
     },
     {
         "id": 34,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4311822178,
         "latitude": -75.5366626169,
@@ -375,7 +375,7 @@
     },
     {
         "id": 35,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4302877149,
         "latitude": -75.5369724894,
@@ -386,7 +386,7 @@
     },
     {
         "id": 36,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4300817249,
         "latitude": -75.5361863312,
@@ -397,7 +397,7 @@
     },
     {
         "id": 37,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4316760275,
         "latitude": -75.5357846445,
@@ -408,7 +408,7 @@
     },
     {
         "id": 38,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4329542854,
         "latitude": -75.5367429542,
@@ -419,7 +419,7 @@
     },
     {
         "id": 39,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4339193243,
         "latitude": -75.5343557876,
@@ -430,7 +430,7 @@
     },
     {
         "id": 40,
-        "accommodation_name": "Airbnb Torices",
+        "name": "Airbnb Torices",
         "neighborhood": "Torices",
         "longitude": 10.4338995721,
         "latitude": -75.534602538,
@@ -441,7 +441,7 @@
     },
     {
         "id": 41,
-        "accommodation_name": "Airbnb Getsemaní",
+        "name": "Airbnb Getsemaní",
         "neighborhood": "Getsemaní",
         "longitude": 10.4233040206,
         "latitude": -75.5476698377,
@@ -452,7 +452,7 @@
     },
     {
         "id": 42,
-        "accommodation_name": "Airbnb Getsemaní",
+        "name": "Airbnb Getsemaní",
         "neighborhood": "Getsemaní",
         "longitude": 10.4234018853,
         "latitude": -75.547510627,
@@ -463,7 +463,7 @@
     },
     {
         "id": 43,
-        "accommodation_name": "Airbnb Getsemaní",
+        "name": "Airbnb Getsemaní",
         "neighborhood": "Getsemaní",
         "longitude": 10.423100462,
         "latitude": -75.5463165462,
@@ -474,7 +474,7 @@
     },
     {
         "id": 44,
-        "accommodation_name": "Airbnb Getsemaní",
+        "name": "Airbnb Getsemaní",
         "neighborhood": "Getsemaní",
         "longitude": 10.4224428103,
         "latitude": -75.5463006251,
@@ -485,7 +485,7 @@
     },
     {
         "id": 45,
-        "accommodation_name": "Airbnb Getsemaní",
+        "name": "Airbnb Getsemaní",
         "neighborhood": "Getsemaní",
         "longitude": 10.4216505007,
         "latitude": -75.5470508338,
@@ -496,7 +496,7 @@
     },
     {
         "id": 46,
-        "accommodation_name": "Airbnb Getsemaní",
+        "name": "Airbnb Getsemaní",
         "neighborhood": "Getsemaní",
         "longitude": 10.4213898357,
         "latitude": -75.5463799585,
@@ -507,7 +507,7 @@
     },
     {
         "id": 47,
-        "accommodation_name": "Airbnb Manga",
+        "name": "Airbnb Manga",
         "neighborhood": "Manga",
         "longitude": 10.409421252,
         "latitude": -75.5381648306,
@@ -518,7 +518,7 @@
     },
     {
         "id": 48,
-        "accommodation_name": "Airbnb Manga",
+        "name": "Airbnb Manga",
         "neighborhood": "Manga",
         "longitude": 10.4106963668,
         "latitude": -75.5325472663,
@@ -529,7 +529,7 @@
     },
     {
         "id": 49,
-        "accommodation_name": "Airbnb Manga",
+        "name": "Airbnb Manga",
         "neighborhood": "Manga",
         "longitude": 10.4146687031,
         "latitude": -75.5398990785,
@@ -540,7 +540,7 @@
     },
     {
         "id": 50,
-        "accommodation_name": "Airbnb Manga",
+        "name": "Airbnb Manga",
         "neighborhood": "Manga",
         "longitude": 10.417052745,
         "latitude": -75.5368014569,
@@ -551,7 +551,7 @@
     },
     {
         "id": 51,
-        "accommodation_name": "Airbnb Manga",
+        "name": "Airbnb Manga",
         "neighborhood": "Manga",
         "longitude": 10.4150922928,
         "latitude": -75.5350345425,
@@ -562,7 +562,7 @@
     },
     {
         "id": 52,
-        "accommodation_name": "Airbnb Manga",
+        "name": "Airbnb Manga",
         "neighborhood": "Manga",
         "longitude": 10.417628745,
         "latitude": -75.5416149813,

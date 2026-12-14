@@ -4,8 +4,9 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useEffect, useState, useRef } from "react";
 import Navigation from "./Navigation";
+import { StayPlacesType } from "./alojamientos/page";
 
-type PointOfInterest = {
+export interface PointOfInterest  {
   id: number;
   name: string;
   category: string;
@@ -25,8 +26,8 @@ const CartagenaMap = dynamic(() => import("./CartagenaMap"), {
 });
 
 export default function Home() {
-  const [points, setPoints] = useState<PointOfInterest[]>([]);
-  const [selected, setSelected] = useState<PointOfInterest | null>(null);
+  const [points, setPoints] = useState<PointOfInterest[] | StayPlacesType[]>([]);
+  const [selected, setSelected] = useState<PointOfInterest | StayPlacesType | null>(null);
 
 const sectionRef = useRef<HTMLElement | null>(null);
 

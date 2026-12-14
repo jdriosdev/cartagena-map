@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { CircleMarker, MapContainer, Marker, Popup, TileLayer, Tooltip, useMap } from "react-leaflet";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
+import { StayPlacesType } from "./alojamientos/page";
 
 type PointOfInterest = {
   id: number;
@@ -16,7 +17,7 @@ type PointOfInterest = {
   sector_zone: string;
 };
 
-function MapRecenter({ selected }: { selected: PointOfInterest | null }) {
+function MapRecenter({ selected }: { selected: PointOfInterest | StayPlacesType | null }) {
   const map = useMap();
   useEffect(() => {
     if (selected) {
@@ -33,9 +34,9 @@ export default function CartagenaMap({
   selected,
   onSelect,
 }: {
-  points: PointOfInterest[];
-  selected: PointOfInterest | null;
-  onSelect: (point: PointOfInterest) => void;
+  points: PointOfInterest[] | StayPlacesType[];
+  selected: PointOfInterest | StayPlacesType| null;
+  onSelect: (point: PointOfInterest | StayPlacesType| null) => void;
 }) {
 
   if(!points || points.length === 0)  {
@@ -82,7 +83,7 @@ export default function CartagenaMap({
               className="poi-tooltip"
             >
               <strong>{point.name}</strong>
-              <span>{point.category}</span>
+              {/* <span>{point.category}</span> */}
             </Tooltip>
           </CircleMarker>
         );
