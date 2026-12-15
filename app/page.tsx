@@ -27,7 +27,7 @@ const CartagenaMap = dynamic(() => import("./CartagenaMap"), {
 
 export default function Home() {
   const [points, setPoints] = useState<PointOfInterest[] | StayPlacesType[]>([]);
-  const [selected, setSelected] = useState<PointOfInterest | StayPlacesType | null>(null);
+  const [selected, setSelected] = useState<any | null>(null);
 
 const sectionRef = useRef<HTMLElement | null>(null);
 

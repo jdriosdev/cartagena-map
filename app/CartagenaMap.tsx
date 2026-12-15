@@ -36,7 +36,7 @@ export default function CartagenaMap({
 }: {
   points: PointOfInterest[] | StayPlacesType[];
   selected: PointOfInterest | StayPlacesType| null;
-  onSelect: (point: PointOfInterest | StayPlacesType| null) => void;
+  onSelect: (point: any) => void;
 }) {
 
   if(!points || points.length === 0)  {
