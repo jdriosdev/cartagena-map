@@ -10,7 +10,7 @@ export default function PreciosPage() {
             <Navigation />
       
 
-      Precios
+      Please come back later, we are still working on this page.
     </main>
   );
 }

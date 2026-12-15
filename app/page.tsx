@@ -53,31 +53,32 @@ const sectionRef = useRef<HTMLElement | null>(null);
       <section className="hero" id="top">
         <div className="hero-copy">
           <p className="eyebrow">
-            <span /> Caribbean Colombia
+            <span /> La otra Cartagena:
           </p>
           <h1>
-            Where history
+            guía de campo del turismo de
             <br />
-            meets the <em>sea.</em>
+            bajo<em>  costo</em>
           </h1>
           <p className="lede">
-            Wander through sun-washed streets, storied walls, and a city that
-            dances between old-world charm and Caribbean rhythm.
+            A Cartagena de Indias suelen narrarla desde el lujo: casas boutique, restaurantes exclusivos y vitrinas de alto nivel. Sin embargo, existe otra ciudad que se recorre sin tiquete de entrada, que sabe a plaza de mercado o a deliciosos fritos, que se baila a cambio de propinas en Getsemaní y que se habita en hostales o alojamientos de renta corta. En octubre de 2026 salimos a explorarla mediante encuestas, entrevistas, mapas trazados a mano y un ejercicio comparativo del precio de una Coca-Cola y una botella de agua en distintos puntos de la ciudad. Esta página es el punto de partida de este recorrido.
+
+En el mapa interactivo podemos encontrar 48 lugares: plazas, fortificaciones, museos, parques iglesias, playas y mercados. En todos ellos se puede realizar turismo a bajo costo. Toca cada punto para ver su foto y una breve descripción.
           </p>
           <a className="explore-button" href="#explore">
-            Explore the city <span>↗</span>
+            DESCUBRE LA CIUDAD <span>↗</span>
           </a>
         </div>
 
         <div className="map-column" id="explore">
           <div className="map-header">
             <div>
-              <p>DISCOVER</p>
-              <h2>The walled city</h2>
+              <p>DESCUBRE</p>
+              <h2>La ciudad amurallada</h2>
             </div>
             <div className="map-count">
               <strong>{points.length}</strong>
-              <span>places</span>
+              <span>Lugares</span>
             </div>
           </div>
 

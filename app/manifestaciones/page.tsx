@@ -10,7 +10,7 @@ export default function ManifestacionesPage() {
             <Navigation />
       
 
-      Manifestaciones
+      Please come back later, we are still working on this page.
     </main>
   );
 }

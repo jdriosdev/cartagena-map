@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Cartagena — Where History Meets the Sea",
+  title: "La otra Cartagena: guía de campo del turismo de bajo costo",
   description: "Discover Cartagena's Walled City and Caribbean landmarks.",
 };
 

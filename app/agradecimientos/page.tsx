@@ -9,7 +9,7 @@ export default function AgradecimientosPage() {
     <main className="detail-shell">
       <Navigation />
 
-      Agradeciemientos
+      Please come back later, we are still working on this page.
     </main>
   );
 }
